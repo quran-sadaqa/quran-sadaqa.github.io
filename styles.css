@@ -573,3 +573,17 @@ html[data-theme="day"] .qseekrow .qtime{color:#6B5530}
 .foot .credit b{font-size:1em;color:var(--gold-ink,#e8d9a8);text-shadow:0 0 12px rgba(212,175,95,.25)}
 html[data-theme="day"] .foot .credit{color:#6B5530}
 html[data-theme="day"] .foot .credit b{color:#7a5a12;text-shadow:none}
+
+
+/* player tweaks: full-width progress, distinct short volume */
+.qseekrow{flex-wrap:wrap;row-gap:4px}
+.qseekrow label{display:none}
+.qseekrow input[type=range]{flex:1 1 100%;width:100%;order:1}
+.qseekrow .qtime{order:2;margin-inline-start:auto;text-align:left}
+.qvolrow{justify-content:flex-start;gap:10px}
+.qvolrow .vlabel{width:auto;display:flex;align-items:center;color:var(--gold)}
+.qvolrow .vlabel svg{width:22px;height:22px}
+.qvolrow input[type=range]{flex:0 0 110px;width:110px;height:18px}
+.qvolrow .qvolval{font-size:12px;min-width:36px;color:rgba(243,227,196,.7);font-variant-numeric:tabular-nums}
+html[data-theme="day"] .qvolrow .vlabel{color:#9A7428}
+html[data-theme="day"] .qvolrow .qvolval{color:#6B5530}

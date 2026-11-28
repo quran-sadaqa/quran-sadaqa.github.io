@@ -71,8 +71,12 @@
   }
   recSel.addEventListener('change', () => qLoad(!qa.paused));
   surahSel.addEventListener('change', () => qLoad(!qa.paused));
-  $('#qVol').addEventListener('input', e => { qa.volume = Number(e.target.value) / 100; });
-  qa.volume = 0.8;
+  const volEl = $('#qVol'), volVal = $('#qVolVal');
+  const setVol = () => { qa.volume = Number(volEl.value) / 100; volVal.textContent = volEl.value + '%'; };
+  volEl.addEventListener('input', setVol);
+  volEl.value = 70; setVol();
+  ['play', 'playing'].forEach(ev => qa.addEventListener(ev, () => document.body.classList.add('playing')));
+  ['pause', 'ended', 'emptied', 'error'].forEach(ev => qa.addEventListener(ev, () => document.body.classList.remove('playing')));
   /* playback progress / seek bar */
   const seek = $('#qSeek'), qTime = $('#qTime');
   let seeking = false;

@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Amiri+Quran&family=Aref+Ruqaa:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -80,9 +80,10 @@
         <input id="qSeek" type="range" min="0" max="1000" step="1" value="0" disabled aria-label="موضع التلاوة">
         <span class="qtime" id="qTime" dir="ltr">0:00 / 0:00</span>
       </div>
-      <div class="qrow">
-        <label for="qVol">الصوت</label>
-        <input id="qVol" type="range" min="0" max="100" value="80">
+      <div class="qrow qvolrow">
+        <label class="vlabel" for="qVol" aria-label="الصوت"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="3" y="13" width="4" height="7" rx="1.6" fill="currentColor"/><rect x="17" y="13" width="4" height="7" rx="1.6" fill="currentColor"/></svg></label>
+        <input id="qVol" type="range" min="0" max="100" value="70">
+        <span class="qvolval" id="qVolVal" dir="ltr">70%</span>
       </div>
       <div class="qrow qsave">
         <button class="chip" id="qSave" type="button"><b>احفظ السورة بدون نت</b></button>
@@ -114,7 +115,7 @@
 <audio id="qa" preload="auto"></audio>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="data.js?v=1"></script>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 <script src="photo.js?v=2"></script>
 </body>
 </html>

@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Amiri+Quran&family=Aref+Ruqaa:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="ruqya.css?v=1">
 </head>
 <body>
 
@@ -93,6 +94,33 @@
 
   </section>
 
+  <section class="ruqya" id="ruqya">
+    <div class="rqhead">
+      <h2>الرقية الشرعية</h2>
+      <p>اختر الشيخ</p>
+    </div>
+    <div class="rqgrid" id="rqGrid"></div>
+    <div class="rqbar">
+      <button class="rqplay" id="rqPlay" type="button" aria-label="تشغيل الرقية">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ic-play"><path d="M8.4 6.2v11.6c0 .9 1 1.5 1.8 1L19 13a1.2 1.2 0 0 0 0-2l-8.8-5.8c-.8-.5-1.8.1-1.8 1z" fill="currentColor"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ic-pause"><rect x="7" y="5.5" width="3.4" height="13" rx="1.2" fill="currentColor"/><rect x="13.6" y="5.5" width="3.4" height="13" rx="1.2" fill="currentColor"/></svg>
+      </button>
+      <div class="rqmeta"><b id="rqNow">الشيخ محمد أحمد حسن</b><span id="rqState">جاهز</span></div>
+      <button class="rqrep" id="rqRepeat" type="button" aria-pressed="false" title="تكرار الرقية">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.2h9.2m0 0-2.6-2.6m2.6 2.6-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.5 15.8H8.3m0 0 2.6 2.6m-2.6-2.6 2.6-2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>تكرار</span>
+      </button>
+      <div class="rqseek">
+        <input id="rqSeek" type="range" min="0" max="1000" step="1" value="0" disabled aria-label="موضع الرقية">
+        <span class="rqtime" id="rqTime" dir="ltr">0:00 / 0:00</span>
+      </div>
+    </div>
+    <div class="rqembed" id="rqEmbed" hidden>
+      <div id="rqYt" title="الرقية الشرعية — الشيخ محمد أحمد حسن"></div>
+    </div>
+    <p class="rqhint" id="rqHint">رقية الشيخ محمد أحمد حسن بتشتغل من قناته الرسمية على يوتيوب.</p>
+  </section>
+
 </main>
 
 <section class="memorial" id="memorial">
@@ -113,9 +141,11 @@
 <footer class="foot"><span class="credit">Designed by <b>Eng. Hassan El-Tamimy</b></span></footer>
 
 <audio id="qa" preload="auto"></audio>
+<audio id="rqa" preload="none"></audio>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="data.js?v=1"></script>
 <script src="app.js?v=4"></script>
+<script src="ruqya.js?v=1"></script>
 <script src="photo.js?v=2"></script>
 </body>
 </html>

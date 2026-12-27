@@ -11,7 +11,8 @@
     { name: 'ناصر القطامي', src: 'https://quran.tv/mp3/roqya/files/008.mp3' },
     { name: 'إدريس أبكر', src: 'https://quran.tv/mp3/roqya/files/011.mp3' },
     { name: 'خالد القحطاني', src: 'https://quran.tv/mp3/roqya/files/003.mp3' },
-    { name: 'ياسر سلامة', src: 'https://quran.tv/mp3/roqya/files/007.mp3' }
+    { name: 'ياسر سلامة', src: 'https://quran.tv/mp3/roqya/files/007.mp3' },
+    { name: 'الهنجر الذهبية', src: 'hanajir-dhahabiyya.mp3', hint: 'الرقية الشرعية — ملف MP3 محفوظ على الموقع.' }
   ];
   const $ = s => document.querySelector(s);
   const grid = $('#rqGrid');
